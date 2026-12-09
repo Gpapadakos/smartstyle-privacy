@@ -1,46 +1,103 @@
 <!DOCTYPE html>
 <html lang="el">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SmartStyle — Privacy Policy / Πολιτική Απορρήτου</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #1a1a1a; }
-    h1, h2 { color: #111; }
-    hr { margin: 40px 0; border: 0; border-top: 1px solid #ddd; }
-    .box { background: #f5f5f5; padding: 16px; border-radius: 8px; }
+    :root { --bg: #fafafa; --card: #ffffff; --text: #18181b; --muted: #52525b; --border: #e4e4e7; --accent: #111827; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; margin: 0; padding: 24px 16px; }
+    .container { max-width: 820px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 32px; }
+    .lang-nav { display: flex; gap: 12px; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+    .lang-nav a { text-decoration: none; color: var(--accent); font-weight: 600; padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px; font-size: 14px; }
+    h1 { font-size: 26px; margin-top: 0; }
+    h2 { font-size: 19px; margin-top: 28px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .meta { color: var(--muted); font-size: 14px; }
+    hr.divider { border: 0; border-top: 2px dashed var(--border); margin: 48px 0; }
   </style>
 </head>
 <body>
+  <div class="container">
+    <div class="lang-nav">
+      <a href="#en">English</a>
+      <a href="#el">Ελληνικά</a>
+    </div>
 
-  <h1>Πολιτική Απορρήτου — SmartStyle</h1>
-  <p><strong>Τελευταία ενημέρωση:</strong> Δεκέμβριος 2026</p>
-  <p>Η εφαρμογή <strong>SmartStyle</strong> σέβεται την ιδιωτικότητά σας. Η παρούσα πολιτική εξηγεί ποια δεδομένα συλλέγονται και πώς χρησιμοποιούνται.</p>
+    <!-- ENGLISH SECTION -->
+    <section id="en" lang="en">
+      <h1>Privacy Policy — SmartStyle</h1>
+      <p class="meta"><strong>Application:</strong> SmartStyle (<code>gr.smartstyle.app</code>) · <strong>Last Updated:</strong> December 2026</p>
 
-  <h2>1. Δεδομένα που συλλέγουμε</h2>
-  <ul>
-    <li><strong>Στοιχεία Λογαριασμού:</strong> Διεύθυνση email και αναγνωριστικό χρήστη (User ID) μέσω Google Sign-In / Firebase Authentication για τη δημιουργία και σύνδεση στον λογαριασμό σας.</li>
-    <li><strong>Προφίλ &amp; Ντουλάπα:</strong> Προτιμήσεις στυλ, μεγέθη, μετρήσεις και καταχωρίσεις ρούχων που αποθηκεύετε στον λογαριασμό σας (Firebase Firestore / Storage).</li>
-    <li><strong>Κάμερα &amp; Φωτογραφίες:</strong> Πρόσβαση στην κάμερα και τη συλλογή μόνο όταν επιλέγετε να φωτογραφίσετε ή να ανεβάσετε ένα ρούχο για ανάλυση και αποθήκευση στη ντουλάπα σας.</li>
-    <li><strong>Τοποθεσία κατά προσέγγιση:</strong> Χρησιμοποιείται προαιρετικά μόνο για προτάσεις ντυσίματος βάσει καιρού.</li>
-  </ul>
+      <h2>1. Data Controller & Contact</h2>
+      <p>The Data Controller responsible for processing your personal data is the creator of <strong>SmartStyle</strong> (<code>gr.smartstyle.app</code>). For any privacy inquiries or GDPR requests, contact us at <a href="mailto:papadakosgeorge3@gmail.com">papadakosgeorge3@gmail.com</a>.</p>
+      <p>Data processing complies with the EU General Data Protection Regulation (GDPR — Regulation (EU) 2016/679) and Greek Law 4624/2019. You retain the right to lodge a complaint with the Hellenic Data Protection Authority (<a href="https://www.dpa.gr" target="_blank" rel="noopener">www.dpa.gr</a>).</p>
 
-  <h2>2. Χρήση και Ασφάλεια Δεδομένων</h2>
-  <p>Τα δεδομένα χρησιμοποιούνται αποκλειστικά για τη λειτουργία της εφαρμογής SmartStyle. Δεν πωλούνται και δεν κοινοποιούνται σε τρίτους για διαφημιστικούς σκοπούς. Όλα τα δεδομένα μεταφέρονται κρυπτογραφημένα (HTTPS/TLS) μέσω Google Firebase.</p>
+      <h2>2. Data We Collect</h2>
+      <ul>
+        <li><strong>Account Information:</strong> Via Google Sign-In, we receive your unique User ID (UID), email address, and display name to authenticate your account and isolate your wardrobe data.</li>
+        <li><strong>Wardrobe & Outfits:</strong> Clothing item photos you upload or scan, garment attributes (category, color, season, occasion), saved outfits (including up to 6 accessories per outfit), and Travel Suitcase packing lists.</li>
+        <li><strong>Optional Style Profile:</strong> Gender, age, height, weight, calculated BMI, skin tone, hair/eye color, clothing/shoe size standards (EU/US/UK), lifestyle tags (up to 3 selections), and fit preferences.</li>
+        <li><strong>Approximate Location (On-Demand Only):</strong> City/coordinates requested exclusively when you use weather-based outfit suggestions (Today & Tomorrow at 10:00 AM). We perform <strong>no background location tracking</strong> and store <strong>no location history</strong>.</li>
+        <li><strong>Local On-Device Preferences:</strong> Theme mode (Auto/Light/Dark), measurement units (Metric/Imperial), size standard (EU/US/UK), a 4-hour local cache for the "Our Top Pick" outfit card, and optional local reminder notifications. These stay strictly on your device.</li>
+      </ul>
 
-  <hr>
+      <h2>3. 100% On-Device AI Processing</h2>
+      <p>All computer vision and garment recognition features—including <strong>Google ML Kit</strong> (background removal / pose detection) and <strong>ONNX Runtime with SigLIP</strong>—execute <strong>100% locally on your device</strong>. Your clothing photos are never sent to external AI servers for analysis.</p>
+      <p><em>Note:</em> Upon your first garment scan, the app performs a one-time download of the open-source <code>.onnx</code> model file from Hugging Face. No personal data or images are transmitted during this download.</p>
 
-  <div id="account-deletion" class="box">
-    <h2>3. Διαγραφή Λογαριασμού &amp; Δεδομένων (Account Deletion)</h2>
-    <p>Μπορείτε να ζητήσετε την οριστική διαγραφή του λογαριασμού σας στο <strong>SmartStyle</strong> και όλων των συσχετισμένων δεδομένων (στοιχεία προφίλ, ντουλάπα, φωτογραφίες) ανά πάσα στιγμή:</p>
-    <ul>
-      <li>Στείλτε email στο <strong>smartstyle.app.help@gmail.com</strong> με θέμα <em>«Account Deletion Request»</em> από τη διεύθυνση email που χρησιμοποιείτε στην εφαρμογή.</li>
-      <li>Το αίτημά σας θα ολοκληρωθεί εντός 7 εργάσιμων ημερών και όλα τα δεδομένα σας θα διαγραφούν οριστικά από τους διακομιστές μας (Firebase Authentication, Firestore &amp; Storage).</li>
-    </ul>
+      <h2>4. Third-Party Service Providers</h2>
+      <ul>
+        <li><strong>Google Firebase (Authentication, Cloud Firestore <code>(default)</code> database, Firebase App Check):</strong> Stores your account and wardrobe securely using TLS encryption in transit, AES-256 encryption at rest, and strict per-user Firestore Security Rules (<code>request.auth.uid == userId</code>).</li>
+        <li><strong>Weather Services (Open-Meteo API & MET Norway Locationforecast 2.0):</strong> Used solely to retrieve weather forecasts for outfit recommendations. Only approximate coordinates/city are transmitted—never your name, email, or user ID.</li>
+        <li><strong>No Ads & No Data Selling:</strong> SmartStyle contains no third-party advertising trackers and never sells or rents your personal data.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>SmartStyle is not directed to children under the age of <strong>13</strong> internationally, or under the age of <strong>15</strong> in Greece (pursuant to Article 21 of Greek Law 4624/2019).</p>
+
+      <h2>6. Data Retention & Permanent Deletion</h2>
+      <p>Your data is retained only while your account remains active. You may permanently delete your account and all associated data immediately inside the app via <strong>Avatar / Profile (top-right) → Settings → Delete Account & Data</strong>, or by emailing <a href="mailto:papadakosgeorge3@gmail.com">papadakosgeorge3@gmail.com</a>. Once deleted, no backups or copies are retained.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- GREEK SECTION -->
+    <section id="el" lang="el">
+      <h1>Πολιτική Απορρήτου — SmartStyle</h1>
+      <p class="meta"><strong>Εφαρμογή:</strong> SmartStyle (<code>gr.smartstyle.app</code>) · <strong>Τελευταία ενημέρωση:</strong> Δεκέμβριος 2026</p>
+
+      <h2>1. Υπεύθυνος Επεξεργασίας & Επικοινωνία</h2>
+      <p>Υπεύθυνος Επεξεργασίας για τα προσωπικά σας δεδομένα είναι ο δημιουργός της εφαρμογής <strong>SmartStyle</strong> (<code>gr.smartstyle.app</code>). Για οποιοδήποτε αίτημα σχετικά με τα δεδομένα σας ή τον GDPR, μπορείτε να επικοινωνείτε στο <a href="mailto:papadakosgeorge3@gmail.com">papadakosgeorge3@gmail.com</a>.</p>
+      <p>Η επεξεργασία συμμορφώνεται πλήρως με τον Γενικό Κανονισμό Προστασίας Δεδομένων (GDPR — Κανονισμός ΕΕ 2016/679) και τον Ν. 4624/2019. Διατηρείτε το δικαίωμα υποβολής καταγγελίας στην Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (<a href="https://www.dpa.gr" target="_blank" rel="noopener">www.dpa.gr</a>).</p>
+
+      <h2>2. Δεδομένα που Συλλέγονται</h2>
+      <ul>
+        <li><strong>Στοιχεία Λογαριασμού:</strong> Μέσω του Google Sign-In λαμβάνουμε το μοναδικό αναγνωριστικό χρήστη (UID), το email και το όνομα εμφάνισης για την ταυτοποίηση και απομόνωση της ντουλάπας σας.</li>
+        <li><strong>Ντουλάπα & Outfits:</strong> Φωτογραφίες ρούχων που ανεβάζετε, χαρακτηριστικά ρούχων (κατηγορία, χρώμα, εποχή, περίσταση), αποθηκευμένα σύνολα (με έως 6 αξεσουάρ) και λίστες ταξιδιού (Suitcase).</li>
+        <li><strong>Προαιρετικό Προφίλ:</strong> Φύλο, ηλικία, ύψος, βάρος, υπολογισμός BMI, τόνος δέρματος, χρώμα μαλλιών/ματιών, μεγέθη (EU/US/UK), επιλογές lifestyle (έως 3 επιλογές) και στυλιστικές προτιμήσεις.</li>
+        <li><strong>Κατά Προσέγγιση Τοποθεσία (Μόνο κατόπιν αιτήματος):</strong> Πόλη/συντεταγμένες αποκλειστικά όταν ζητάτε προτάσεις καιρού (Σήμερα & Αύριο 10:00 π.μ.). Δεν πραγματοποιείται <strong>καμία παρακολούθηση στο παρασκήνιο</strong> και δεν αποθηκεύεται <strong>κανένα ιστορικό τοποθεσίας</strong>.</li>
+        <li><strong>Τοπικές Ρυθμίσεις (Μόνο στη συσκευή):</strong> Θέμα (Auto/Light/Dark), μονάδες μέτρησης (Metric/Imperial), πρότυπο μεγεθών (EU/US/UK), τοπική cache 4 ωρών για το «Our Top Pick» και προαιρετικές ειδοποιήσεις υπενθύμισης. Παραμένουν αποκλειστικά στη συσκευή σας.</li>
+      </ul>
+
+      <h2>3. 100% On-Device AI (Τοπική Επεξεργασία)</h2>
+      <p>Όλες οι λειτουργίες υπολογιστικής όρασης και αναγνώρισης ρούχων — το <strong>Google ML Kit</strong> (αφαίρεση φόντου / pose) και το <strong>ONNX Runtime + SigLIP</strong> — εκτελούνται <strong>100% τοπικά στη συσκευή σας</strong>, χωρίς να αποστέλλονται φωτογραφίες σε εξωτερικούς AI servers.</p>
+      <p><em>Σημείωση:</em> Κατά την πρώτη σάρωση ρούχου πραγματοποιείται μία φορά λήψη του open-source αρχείου μοντέλου (<code>.onnx</code>) από το Hugging Face, χωρίς καμία αποστολή προσωπικών δεδομένων ή εικόνων.</p>
+
+      <h2>4. Τρίτοι Πάροχοι Υπηρεσιών</h2>
+      <ul>
+        <li><strong>Google Firebase (Authentication, Cloud Firestore <code>(default)</code> database, App Check):</strong> Αποθηκεύει με ασφάλεια τον λογαριασμό και τη ντουλάπα σας με κρυπτογράφηση TLS κατά τη μεταφορά, AES-256 κατά την αποθήκευση και αυστηρούς κανόνες πρόσβασης ανά χρήστη (<code>request.auth.uid == userId</code>).</li>
+        <li><strong>Υπηρεσίες Καιρού (Open-Meteo API & MET Norway Locationforecast 2.0):</strong> Χρησιμοποιούνται αποκλειστικά για την πρόγνωση καιρού. Αποστέλλονται μόνο κατά προσέγγιση συντεταγμένες/πόλη και ποτέ προσωπικά στοιχεία.</li>
+        <li><strong>Χωρίς Διαφημίσεις & Πώληση Δεδομένων:</strong> Δεν χρησιμοποιούνται διαφημιστικοί trackers και τα δεδομένα σας δεν πωλούνται ούτε παραχωρούνται σε τρίτους.</li>
+      </ul>
+
+      <h2>5. Ηλικιακό Όριο</h2>
+      <p>Η εφαρμογή δεν απευθύνεται σε παιδιά κάτω των <strong>13 ετών</strong> διεθνώς ή κάτω των <strong>15 ετών</strong> στην Ελλάδα (σύμφωνα με το άρθρο 21 του Ν. 4624/2019).</p>
+
+      <h2>6. Διατήρηση & Οριστική Διαγραφή Δεδομένων</h2>
+      <p>Τα δεδομένα σας διατηρούνται μόνο όσο ο λογαριασμός σας είναι ενεργός. Μπορείτε να διαγράψετε οριστικά τον λογαριασμό και όλα τα δεδομένα σας άμεσα μέσα από την εφαρμογή (<strong>Avatar / Προφίλ πάνω δεξιά → Ρυθμίσεις → Διαγραφή Λογαριασμού & Δεδομένων</strong>) ή στέλνοντας email στο <a href="mailto:papadakosgeorge3@gmail.com">papadakosgeorge3@gmail.com</a>. Μετά τη διαγραφή δεν διατηρείται κανένα αντίγραφο.</p>
+    </section>
   </div>
-
-  <h2>4. Επικοινωνία</h2>
-  <p>Για οποιαδήποτε ερώτηση σχετικά με την Πολιτική Απορρήτου, επικοινωνήστε στο: <strong>smartstyle.app.help@gmail.com</strong></p>
-
 </body>
 </html>
